@@ -1,0 +1,97 @@
+.row {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  max-width: 740px;
+  margin: 0 auto 28px;
+  padding: 0 24px;
+  animation: fadeUp 0.2s ease;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+  margin-top: 2px;
+}
+.userAvatar { background: #5436da; font-size: 1rem; }
+.botAvatar  {
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.body { flex: 1; min-width: 0; }
+
+.bubble {
+  font-size: 0.93rem;
+  line-height: 1.72;
+  color: var(--text);
+  word-break: break-word;
+}
+.userBubble {
+  background: var(--user-bg);
+  border-radius: 12px;
+  padding: 11px 15px;
+  display: inline-block;
+  max-width: 85%;
+}
+.botBubble {
+  background: transparent;
+  padding-top: 3px;
+}
+
+.cursor {
+  display: inline-block;
+  animation: blink 0.7s step-end infinite;
+  color: var(--accent);
+  margin-left: 1px;
+}
+@keyframes blink {
+  0%,100% { opacity: 1; }
+  50%      { opacity: 0; }
+}
+
+/* Sources */
+.sources {
+  margin-top: 14px;
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+}
+.sourcesLabel {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+.sourceCard {
+  display: flex;
+  gap: 9px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 9px 12px;
+  margin-bottom: 7px;
+  transition: border-color 0.15s;
+}
+.sourceCard:hover { border-color: var(--accent); }
+.srcIcon { color: var(--accent); flex-shrink: 0; margin-top: 2px; }
+.srcContent { flex: 1; min-width: 0; }
+.srcHeader { display: flex; align-items: center; gap: 8px; margin-bottom: 3px; }
+.srcName { font-size: 0.78rem; font-weight: 500; color: var(--text); }
+.srcPage { font-size: 0.7rem; color: var(--muted); }
+.srcExcerpt { font-size: 0.75rem; color: var(--muted); font-style: italic; line-height: 1.4; }
